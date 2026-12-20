@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>تجربتنا الأمنية</title>
+</head>
+<body>
+<h1>مرحباً يا أخي 🔐</h1>
+<p>دي تجربة تعليمية للأمن السيبراني.</p>
+<button onclick="alert('أحسنت! نجحت التجربة')">
+اضغط هنا
+</button>
+</body>
+</html>
